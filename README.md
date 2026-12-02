@@ -11,3 +11,5 @@ Sources:
 These files are derived from public government records. They are approximate, can be out of date, and are not legal advice. A mining claim shown here marks a recorded claim in the area, not a surveyed boundary.
 
 File names carry a content hash. A changed file gets a new name.
+
+The files end in `.mvt` on purpose. GitHub Pages compresses unknown binary types, and a compressed response breaks the byte-range requests PMTiles readers make. The vector tile type is served as is. The content is a PMTiles archive.
